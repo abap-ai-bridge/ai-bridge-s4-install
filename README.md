@@ -11,6 +11,7 @@ Installs the [ABAP AI Bridge](https://github.com/abap-ai-bridge/ai-bridge) with 
 | [ai-bridge-agent](https://github.com/abap-ai-bridge/ai-bridge-agent) | `ZAIB_AGENT` | ABAP calls a language model |
 | [ai-bridge-fiori](https://github.com/abap-ai-bridge/ai-bridge-fiori) | `ZAIB_FIORI` | maintenance apps and HTTP entry point |
 | [ai-bridge-onprem](https://github.com/abap-ai-bridge/ai-bridge-onprem) | `ZAIB_ONPREM` | destination and API key, so that ABAP itself can ask a language model. In Standard ABAP |
+| [ai-bridge-fiori-onprem](https://github.com/abap-ai-bridge/ai-bridge-fiori-onprem) | `ZAIB_FIORI_ONPREM` | lets the maintenance app create tools from service definitions of SAP and from those in normal customer packages. In Standard ABAP |
 
 ## Installation
 

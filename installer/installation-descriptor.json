@@ -56,6 +56,16 @@
         "Agent"
       ],
       "description": "destination and API key"
+    },
+    {
+      "name": "Fiori On-Premise",
+      "url": "https://github.com/abap-ai-bridge/ai-bridge-fiori-onprem",
+      "package": "ZAIB_FIORI_ONPREM",
+      "optional": false,
+      "dependsOn": [
+        "Fiori"
+      ],
+      "description": "apps: read all service definitions"
     }
   ],
   "packages": [
@@ -64,6 +74,12 @@
       "parent": "ZAIB_ONPREM",
       "languageVersion": "NAC",
       "description": "AI Bridge Agent: Destination and API Key (not Cloud)"
+    },
+    {
+      "name": "ZAIB_ADMIN_ONPREM",
+      "parent": "ZAIB_FIORI_ONPREM",
+      "languageVersion": "NAC",
+      "description": "AI Bridge: Addition to the Maintenance App (not Cloud)"
     }
   ]
 }
