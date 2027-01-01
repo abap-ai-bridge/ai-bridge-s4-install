@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "version": "0.1.0",
+  "rootLanguageVersion": "AC",
+  "fioriAuthContent": {
+    "AC": "ZAIB_FIORI_AUTH"
+  },
+  "repositories": [
+    {
+      "name": "Tool Base",
+      "url": "https://github.com/abap-ai-bridge/ai-bridge-base",
+      "package": "ZAIB_BASE",
+      "optional": false,
+      "dependsOn": [],
+      "description": "tools, authorization, audit"
+    },
+    {
+      "name": "MCP Server",
+      "url": "https://github.com/abap-ai-bridge/ai-bridge-mcp",
+      "package": "ZAIB_MCP",
+      "optional": false,
+      "dependsOn": [
+        "Tool Base"
+      ],
+      "description": "MCP protocol"
+    },
+    {
+      "name": "Agent",
+      "url": "https://github.com/abap-ai-bridge/ai-bridge-agent",
+      "package": "ZAIB_AGENT",
+      "optional": false,
+      "dependsOn": [
+        "Tool Base"
+      ],
+      "description": "ABAP calls a language model"
+    },
+    {
+      "name": "Fiori",
+      "url": "https://github.com/abap-ai-bridge/ai-bridge-fiori",
+      "package": "ZAIB_FIORI",
+      "optional": false,
+      "dependsOn": [
+        "Tool Base",
+        "MCP Server",
+        "Agent"
+      ],
+      "description": "apps and HTTP entry point"
+    },
+    {
+      "name": "On-Premise",
+      "url": "https://github.com/abap-ai-bridge/ai-bridge-onprem",
+      "package": "ZAIB_ONPREM",
+      "optional": false,
+      "dependsOn": [
+        "Tool Base",
+        "Agent"
+      ],
+      "description": "destination and API key"
+    }
+  ],
+  "packages": [
+    {
+      "name": "ZAIB_AGENT_ONPREM",
+      "parent": "ZAIB_ONPREM",
+      "languageVersion": "NAC",
+      "description": "AI Bridge Agent: Destination and API Key (not Cloud)"
+    }
+  ]
+}
