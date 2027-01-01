@@ -1,6 +1,6 @@
 # ABAP AI Bridge: Installation for S/4HANA from 2023 on
 
-Installs the [ABAP AI Bridge](https://github.com/abap-ai-bridge/ai-bridge-base) with the Fiori maintenance apps in one run of the [abapgit-installation-kit](https://github.com/brandeis-consulting/abapgit-installation-kit). This repository holds only the [description](installer/installation-descriptor.json) for the kit, no ABAP code.
+Installs the [ABAP AI Bridge](https://github.com/abap-ai-bridge/ai-bridge) with the Fiori maintenance apps in one run of the [abapgit-installation-kit](https://github.com/brandeis-consulting/abapgit-installation-kit). This repository holds only the [description](installer/installation-descriptor.json) for the kit, no ABAP code.
 
 **Status:** the bridge is in development, not for production. All parts run on ABAP Platform 2023. **The installation with this description has never been run**, neither in an empty system nor as an update. Start in a sandbox.
 
@@ -26,7 +26,7 @@ Then continue with the [apps](https://github.com/abap-ai-bridge/ai-bridge-fiori#
 
 Until January 2027 apps, HTTP entry point and destination belonged to other repositories. If your system still has them there, move the packages **before** you run the kit, otherwise objects can be deleted, and with the table `ZAIB_LLM_KEY` the API keys: [steps for the apps](https://github.com/abap-ai-bridge/ai-bridge-fiori#move-from-the-older-repositories), [steps for destination and key](https://github.com/abap-ai-bridge/ai-bridge-onprem#move-from-ai-bridge-agent).
 
-If only ABAP Cloud is allowed in your system, use [ai-bridge-cloud-install](https://github.com/abap-ai-bridge/ai-bridge-cloud-install). Demos are in [ai-bridge-demo-install](https://github.com/abap-ai-bridge/ai-bridge-demo-install), they do not belong in a productive system. The tools for test users are not part of it either. See [all repositories](https://github.com/abap-ai-bridge/ai-bridge-base#repositories).
+If only ABAP Cloud is allowed in your system, use [ai-bridge-cloud-install](https://github.com/abap-ai-bridge/ai-bridge-cloud-install). Demos are in [ai-bridge-demo-install](https://github.com/abap-ai-bridge/ai-bridge-demo-install), they do not belong in a productive system. The tools for test users are not part of it either. See [all repositories](https://github.com/abap-ai-bridge/ai-bridge#all-repositories).
 
 ## License
 
